@@ -235,6 +235,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aarchi25/DSA-practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Aarchi25/DSA-practice/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0222-count-complete-tree-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0410-split-array-largest-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Aarchi25/DSA-practice/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/Aarchi25/DSA-practice/tree/master/1004-max-consecutive-ones-iii) |
@@ -319,6 +320,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/Aarchi25/DSA-practice/tree/master/0067-add-binary) |
 | [0191-number-of-1-bits](https://github.com/Aarchi25/DSA-practice/tree/master/0191-number-of-1-bits) |
+| [0222-count-complete-tree-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/Aarchi25/DSA-practice/tree/master/0231-power-of-two) |
 ## Trie
 |  |
@@ -420,6 +422,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Aarchi25/DSA-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Aarchi25/DSA-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Aarchi25/DSA-practice/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Aarchi25/DSA-practice/tree/master/0257-binary-tree-paths) |
@@ -480,6 +483,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Aarchi25/DSA-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Aarchi25/DSA-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Aarchi25/DSA-practice/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Aarchi25/DSA-practice/tree/master/0257-binary-tree-paths) |
