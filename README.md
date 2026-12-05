@@ -436,6 +436,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Aarchi25/DSA-practice/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0965-univalued-binary-tree) |
@@ -467,6 +468,7 @@
 | [0617-merge-two-binary-trees](https://github.com/Aarchi25/DSA-practice/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0662-maximum-width-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Aarchi25/DSA-practice/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0965-univalued-binary-tree) |
@@ -504,6 +506,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Aarchi25/DSA-practice/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0965-univalued-binary-tree) |
@@ -528,6 +531,7 @@
 | [0617-merge-two-binary-trees](https://github.com/Aarchi25/DSA-practice/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0662-maximum-width-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/Aarchi25/DSA-practice/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
@@ -557,6 +561,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/Aarchi25/DSA-practice/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/Aarchi25/DSA-practice/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Aarchi25/DSA-practice/tree/master/0938-range-sum-of-bst) |
 ## Radix Sort
