@@ -9,31 +9,48 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
+class BSTIterator {
+private: stack<TreeNode*> myStack;
+bool reverse=true;
+public:
+    BSTIterator(TreeNode* root,bool isReverse) {
+        reverse=isReverse;
+        pushAll(root);
+    }
+    
+    int next() {
+        TreeNode*tmpNode=myStack.top();
+        myStack.pop();
+        if(!reverse) pushAll(tmpNode->right);
+        else pushAll(tmpNode->left);
+        return tmpNode->val;
+    }
+    
+    bool hasNext() {
+        return !myStack.empty();
+    }
+private:
+    void pushAll(TreeNode*node){
+        while(node!=NULL){
+            myStack.push(node);
+            if(reverse==true) node=node->right;
+            else node=node->left;
+        }
+    }
+};
 class Solution {
 public:
-    void  inorder(TreeNode*root,vector<int>&nums){
-        if(root==NULL) return ;
-        inorder(root->left,nums);
-        nums.push_back(root->val);
-        inorder(root->right,nums);
-    }
     bool findTarget(TreeNode* root, int k) {
-        vector<int> nums;
-        inorder(root, nums);
-        int left = 0;
-        int right = nums.size() - 1;
-        while (left < right) {
-            int currentSum = nums[left] + nums[right];
-            if (currentSum == k) {
-                return true;
-            }
-            if (currentSum < k) {
-                left++;
-            } 
-            else {
-                right--;
-            }
-        }
+       if(!root) return false;
+       BSTIterator l(root,false);
+       BSTIterator r(root,right);
+       int i=l.next();
+       int j=r.next();
+       while(i<j){
+        if(i+j==k) return true;
+        else if(i+j<k) i=l.next();
+        else j=r.next();
+       }
         return false;
     }
     
