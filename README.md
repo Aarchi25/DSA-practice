@@ -326,6 +326,7 @@
 | [1873-calculate-special-bonus](https://github.com/Aarchi25/DSA-practice/tree/master/1873-calculate-special-bonus) |
 | [1890-the-latest-login-in-2020](https://github.com/Aarchi25/DSA-practice/tree/master/1890-the-latest-login-in-2020) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Aarchi25/DSA-practice/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+| [3436-find-valid-emails](https://github.com/Aarchi25/DSA-practice/tree/master/3436-find-valid-emails) |
 | [3570-find-books-with-no-available-copies](https://github.com/Aarchi25/DSA-practice/tree/master/3570-find-books-with-no-available-copies) |
 ## Bit Manipulation
 |  |
