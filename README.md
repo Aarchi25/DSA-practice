@@ -147,6 +147,7 @@
 | [0002-add-two-numbers](https://github.com/Aarchi25/DSA-practice/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Aarchi25/DSA-practice/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/Aarchi25/DSA-practice/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/Aarchi25/DSA-practice/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/Aarchi25/DSA-practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Aarchi25/DSA-practice/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Aarchi25/DSA-practice/tree/master/0202-happy-number) |
@@ -248,6 +249,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Aarchi25/DSA-practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aarchi25/DSA-practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Aarchi25/DSA-practice/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Aarchi25/DSA-practice/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0410-split-array-largest-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0410-split-array-largest-sum) |
@@ -643,4 +645,8 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Aarchi25/DSA-practice/tree/master/0173-binary-search-tree-iterator) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Aarchi25/DSA-practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
