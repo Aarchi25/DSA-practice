@@ -46,6 +46,7 @@
 | [0257-binary-tree-paths](https://github.com/Aarchi25/DSA-practice/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Aarchi25/DSA-practice/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Aarchi25/DSA-practice/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Aarchi25/DSA-practice/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Aarchi25/DSA-practice/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/Aarchi25/DSA-practice/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/Aarchi25/DSA-practice/tree/master/0412-fizz-buzz) |
@@ -99,6 +100,7 @@
 | [0217-contains-duplicate](https://github.com/Aarchi25/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aarchi25/DSA-practice/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Aarchi25/DSA-practice/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Aarchi25/DSA-practice/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/Aarchi25/DSA-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Aarchi25/DSA-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Aarchi25/DSA-practice/tree/master/0496-next-greater-element-i) |
@@ -119,6 +121,7 @@
 | [0148-sort-list](https://github.com/Aarchi25/DSA-practice/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/Aarchi25/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aarchi25/DSA-practice/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/Aarchi25/DSA-practice/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/Aarchi25/DSA-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0561-array-partition](https://github.com/Aarchi25/DSA-practice/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/Aarchi25/DSA-practice/tree/master/0912-sort-an-array) |
@@ -345,6 +348,7 @@
 | [0191-number-of-1-bits](https://github.com/Aarchi25/DSA-practice/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/Aarchi25/DSA-practice/tree/master/0231-power-of-two) |
+| [0389-find-the-difference](https://github.com/Aarchi25/DSA-practice/tree/master/0389-find-the-difference) |
 ## Trie
 |  |
 | ------- |
