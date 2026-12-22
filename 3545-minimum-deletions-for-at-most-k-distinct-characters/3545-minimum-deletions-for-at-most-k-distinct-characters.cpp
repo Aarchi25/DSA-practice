@@ -1,29 +1,28 @@
 class Solution {
 public:
     int minDeletion(string s, int k) {
-    map<char, int> freq;
+    vector<int> freq(26, 0);
 
     for(char ch : s) {
-        freq[ch]++;
+        freq[ch - 'a']++;
     }
-
-    if(freq.size() <= k) return 0;
 
     vector<int> v;
 
-    for(auto it : freq) {
-        v.push_back(it.second);
+    for(int x : freq) {
+        if(x > 0) v.push_back(x);
     }
 
     sort(v.begin(), v.end());
 
     int ans = 0;
-    int remove = freq.size() - k;
 
-    for(int i = 0; i < remove; i++) {
+    if(v.size() <= k) return 0;
+
+    for(int i = 0; i < (int)v.size() - k; i++) {
         ans += v[i];
     }
 
     return ans;
-   }
+}
 };
