@@ -164,6 +164,7 @@
 | [0171-excel-sheet-column-number](https://github.com/Aarchi25/DSA-practice/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Aarchi25/DSA-practice/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Aarchi25/DSA-practice/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Aarchi25/DSA-practice/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Aarchi25/DSA-practice/tree/master/0412-fizz-buzz) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aarchi25/DSA-practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Aarchi25/DSA-practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -674,4 +675,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Aarchi25/DSA-practice/tree/master/0070-climbing-stairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aarchi25/DSA-practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
