@@ -337,6 +337,7 @@
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Aarchi25/DSA-practice/tree/master/0175-combine-two-tables) |
+| [0176-second-highest-salary](https://github.com/Aarchi25/DSA-practice/tree/master/0176-second-highest-salary) |
 | [0178-rank-scores](https://github.com/Aarchi25/DSA-practice/tree/master/0178-rank-scores) |
 | [0585-investments-in-2016](https://github.com/Aarchi25/DSA-practice/tree/master/0585-investments-in-2016) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Aarchi25/DSA-practice/tree/master/0586-customer-placing-the-largest-number-of-orders) |
