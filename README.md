@@ -160,6 +160,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Aarchi25/DSA-practice/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Aarchi25/DSA-practice/tree/master/0013-roman-to-integer) |
+| [0062-unique-paths](https://github.com/Aarchi25/DSA-practice/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Aarchi25/DSA-practice/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Aarchi25/DSA-practice/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Aarchi25/DSA-practice/tree/master/0069-sqrtx) |
@@ -210,6 +211,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Aarchi25/DSA-practice/tree/master/0005-longest-palindromic-substring) |
+| [0062-unique-paths](https://github.com/Aarchi25/DSA-practice/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Aarchi25/DSA-practice/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/Aarchi25/DSA-practice/tree/master/0198-house-robber) |
@@ -695,4 +697,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Aarchi25/DSA-practice/tree/master/0319-bulb-switcher) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Aarchi25/DSA-practice/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
