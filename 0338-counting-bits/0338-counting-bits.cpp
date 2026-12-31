@@ -1,13 +1,20 @@
 class Solution {
 public:
     vector<int> countBits(int n) {
+        vector<int> ans;
 
-        vector<int> ans(n + 1, 0);
+        for(int i = 0; i <= n; i++) {
+            int num = i;
+            int cnt = 0;
 
-        for(int i = 1; i <= n; i++) {
+            while(num > 0) {
+                if(num % 2 == 1) {
+                    cnt++;
+                }
+                num = num / 2;
+            }
 
-            ans[i] = ans[i / 2] + (i % 2);
-
+            ans.push_back(cnt);
         }
 
         return ans;
