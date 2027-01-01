@@ -289,6 +289,7 @@
 | [0069-sqrtx](https://github.com/Aarchi25/DSA-practice/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Aarchi25/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/Aarchi25/DSA-practice/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Aarchi25/DSA-practice/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/Aarchi25/DSA-practice/tree/master/1004-max-consecutive-ones-iii) |
@@ -710,4 +711,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Aarchi25/DSA-practice/tree/master/0062-unique-paths) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Aarchi25/DSA-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
