@@ -218,6 +218,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Aarchi25/DSA-practice/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/Aarchi25/DSA-practice/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Aarchi25/DSA-practice/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Aarchi25/DSA-practice/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/Aarchi25/DSA-practice/tree/master/0198-house-robber) |
@@ -240,6 +241,7 @@
 | [0035-search-insert-position](https://github.com/Aarchi25/DSA-practice/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Aarchi25/DSA-practice/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/Aarchi25/DSA-practice/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Aarchi25/DSA-practice/tree/master/0066-plus-one) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Aarchi25/DSA-practice/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Aarchi25/DSA-practice/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -447,6 +449,7 @@
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Aarchi25/DSA-practice/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Aarchi25/DSA-practice/tree/master/0064-minimum-path-sum) |
 | [0867-transpose-matrix](https://github.com/Aarchi25/DSA-practice/tree/master/0867-transpose-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/Aarchi25/DSA-practice/tree/master/1901-find-a-peak-element-ii) |
 ## Union-Find
